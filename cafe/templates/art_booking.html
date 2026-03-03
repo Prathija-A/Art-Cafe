@@ -1,0 +1,58 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div style="text-align:center;">
+    <h1 style="font-size:36px;">Art Activity Booking 🎨</h1>
+    <p style="margin-top:10px; color:#f0eaea;">
+        Reserve your creative session now
+    </p>
+</div>
+
+<div style="max-width:500px; margin:50px auto;
+            background:white; padding:30px;
+            border-radius:15px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.08);">
+
+    <form>
+
+        <div style="margin-bottom:15px;">
+            <label>Name</label><br>
+            <input type="text" style="width:100%; padding:8px;
+                   border-radius:6px; border:1px solid #ccc;">
+        </div>
+
+        <div style="margin-bottom:15px;">
+            <label>Email</label><br>
+            <input type="email" style="width:100%; padding:8px;
+                   border-radius:6px; border:1px solid #ccc;">
+        </div>
+
+        <div style="margin-bottom:15px;">
+            <label>Select Activity</label><br>
+            <select style="width:100%; padding:8px;
+                    border-radius:6px; border:1px solid #ccc;">
+                <option>Painting Workshop</option>
+                <option>Pottery Session</option>
+                <option>Art Therapy</option>
+            </select>
+        </div>
+
+        <div style="margin-bottom:15px;">
+            <label>Select Date</label><br>
+            <input type="date" style="width:100%; padding:8px;
+                   border-radius:6px; border:1px solid #ccc;">
+        </div>
+
+        <button type="submit"
+                style="background:#e76f51; color:white;
+                       padding:10px 20px;
+                       border:none; border-radius:8px;">
+            Confirm Booking
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}

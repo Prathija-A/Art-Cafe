@@ -1,0 +1,41 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div style="text-align:center;">
+    <h1 style="font-size:36px;">Our Special Menu ☕</h1>
+    <p style="margin-top:10px; color:#f7f1f1;">
+        Freshly brewed happiness & delicious bites
+    </p>
+</div>
+
+<div style="display:flex; justify-content:center;
+            gap:30px; margin-top:50px; flex-wrap:wrap;">
+
+    <div style="background:white; width:250px; padding:20px;
+                border-radius:12px; text-align:center;
+                box-shadow:0 4px 12px rgba(0,0,0,0.08);">
+        <h3>Cappuccino</h3>
+        <p style="color:#555;">Classic espresso with steamed milk</p>
+        <strong>₹150</strong>
+    </div>
+
+    <div style="background:white; width:250px; padding:20px;
+                border-radius:12px; text-align:center;
+                box-shadow:0 4px 12px rgba(0,0,0,0.08);">
+        <h3>Chocolate Brownie</h3>
+        <p style="color:#555;">Rich & warm chocolate delight</p>
+        <strong>₹120</strong>
+    </div>
+
+    <div style="background:white; width:250px; padding:20px;
+                border-radius:12px; text-align:center;
+                box-shadow:0 4px 12px rgba(0,0,0,0.08);">
+        <h3>Cold Coffee</h3>
+        <p style="color:#555;">Chilled creamy blended coffee</p>
+        <strong>₹180</strong>
+    </div>
+
+</div>
+
+{% endblock %}

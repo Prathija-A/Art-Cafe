@@ -1,0 +1,52 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div style="text-align:center;">
+    <h1 style="font-size:36px;">Contact Us </h1>
+    <p style="margin-top:10px; color:#eee5e5;">
+        We'd love to hear from you!
+    </p>
+</div>
+
+<div style="max-width:500px; margin:50px auto;
+            background:white; padding:30px;
+            border-radius:15px;
+            box-shadow:0 6px 20px rgba(0,0,0,0.08);">
+
+    <form>
+        <div style="margin-bottom:15px;">
+            <label>Name</label><br>
+            <input type="text" style="width:100%; padding:8px;
+                   border-radius:6px; border:1px solid #ccc;">
+        </div>
+
+        <div style="margin-bottom:15px;">
+            <label>Email</label><br>
+            <input type="email" style="width:100%; padding:8px;
+                   border-radius:6px; border:1px solid #ccc;">
+        </div>
+
+        <div style="margin-bottom:15px;">
+            <label>Message</label><br>
+            <textarea rows="4" style="width:100%; padding:8px;
+                      border-radius:6px; border:1px solid #ccc;"></textarea>
+        </div>
+
+        <button type="submit"
+                style="background:#e76f51; color:white;
+                       padding:10px 20px;
+                       border:none; border-radius:8px;">
+            Send Message
+        </button>
+    </form>
+
+    <div style="margin-top:30px; text-align:center; color:#555;">
+        <p>📍 Chennai, India</p>
+        <p>📧 artcafe@email.com</p>
+        <p>📞 +91 98765 43210</p>
+    </div>
+
+</div>
+
+{% endblock %}

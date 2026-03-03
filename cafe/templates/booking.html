@@ -1,0 +1,51 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div style="text-align:center;">
+    <h1 style="font-size:36px;">Choose Your Booking Type </h1>
+    <p style="margin-top:10px; color:#f0e8e8;">
+        Select how you'd like to experience Art Café
+    </p>
+</div>
+
+<div style="display:flex; justify-content:center; gap:40px;
+            margin:60px 20px; flex-wrap:wrap;">
+
+    <div style="background:white; width:300px; padding:30px;
+                border-radius:15px; text-align:center;
+                box-shadow:0 6px 20px rgba(0,0,0,0.08);">
+
+        <h2>🎨 Art Activity</h2>
+        <p style="margin:15px 0; color:#555;">
+            Join painting workshops & creative sessions.
+        </p>
+
+        <a href="/art-booking/"
+           style="background:#e76f51; color:white;
+                  padding:10px 20px; border-radius:8px;
+                  text-decoration:none;">
+            Book Art Activity
+        </a>
+    </div>
+
+    <div style="background:white; width:300px; padding:30px;
+                border-radius:15px; text-align:center;
+                box-shadow:0 6px 20px rgba(0,0,0,0.08);">
+
+        <h2>☕ Café Reservation</h2>
+        <p style="margin:15px 0; color:#555;">
+            Reserve a cozy table and enjoy our menu.
+        </p>
+
+        <a href="/cafe-booking/"
+           style="background:#e76f51; color:white;
+                  padding:10px 20px; border-radius:8px;
+                  text-decoration:none;">
+            Reserve Table
+        </a>
+    </div>
+
+</div>
+
+{% endblock %}
